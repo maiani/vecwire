@@ -25,15 +25,15 @@ classifiers = [
   "Topic :: Scientific/Engineering :: Visualization",
   "Typing :: Typed",
 ]
-dependencies = ["lxml>=4.9"]
+dependencies = ["lxml>=5"]
 
 [project.urls]
 Source = "https://github.com/maiani/vecwire"
 Issues = "https://github.com/maiani/vecwire/issues"
 
 [project.optional-dependencies]
-tex = ["vectex>=0.1"]
-dev = ["lxml-stubs>=0.5", "ty>=0.0.84", "pytest>=8", "ruff>=0.12"]
+tex = ["vectex>=0.5"]
+dev = ["lxml-stubs>=0.5", "ty>=0.0.84", "pytest>=8", "ruff>=0.13"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/vecwire"]

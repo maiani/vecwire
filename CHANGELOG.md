@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Python 3.15 is supported and tested in CI, beside 3.12 to 3.14.
 
+### Changed
+
+- The `tex` extra requires VecTeX 0.5, whose `render_many` gives the same
+  fragments for the same input on every run, and lxml 5 is the floor.
+
 ## [0.3.0] - 2026-10-16
 
 ### Added
