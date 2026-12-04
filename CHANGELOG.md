@@ -15,6 +15,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - The `tex` extra requires VecTeX 0.5, whose `render_many` gives the same
   fragments for the same input on every run, and lxml 5 is the floor.
+- Development tools are a `dev` dependency group instead of an extra:
+  `python -m pip install -e . --group dev` (pip 25.1 or newer).
 
 ## [0.3.0] - 2026-10-16
 

@@ -33,7 +33,9 @@ Issues = "https://github.com/maiani/vecwire/issues"
 
 [project.optional-dependencies]
 tex = ["vectex>=0.5"]
-dev = ["lxml-stubs>=0.5", "ty>=0.0.84", "pytest>=8", "ruff>=0.13"]
+
+[dependency-groups]
+dev = ["types-lxml>=2025.3.30", "ty>=0.0.84", "pytest>=8", "ruff>=0.13"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/vecwire"]

@@ -27,8 +27,8 @@ small and grounded in the Fig. 1(a) example.
 ## Development
 
 - Supported Python: 3.12 and newer.
-- `uv venv && uv pip install -e '.[dev]'` for a development environment; add
-  `.[tex]` (and a TeX installation) to exercise VecTeX labels.
+- `uv venv && uv pip install -e . --group dev` for a development environment;
+  install `.[tex]` instead of `.` (and a TeX installation) to exercise VecTeX labels.
 - Run `ruff format --check .`, `ruff check .`, `ty check`, and `pytest` before
   reporting a change complete. ty checks `src`; type the
   duck-typed inputs with a `Protocol`, not `Any`.

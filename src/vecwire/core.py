@@ -88,9 +88,8 @@ class Circuit:
         self.corner_radius = nonnegative(corner_radius, "corner_radius")
         self._root = etree.Element(
             _tag("svg"),
-            # lxml-stubs types nsmap as Mapping[str, str], but lxml takes the
-            # None key for the default namespace; without it every tag is prefixed.
-            nsmap={None: SVG_NS},  # ty: ignore[invalid-argument-type]
+            # The None key is the default namespace; without it every tag is prefixed.
+            nsmap={None: SVG_NS},
             width=f"{_number(self.width)}{unit}",
             height=f"{_number(self.height)}{unit}",
             viewBox=f"0 0 {_number(self.width)} {_number(self.height)}",

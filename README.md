@@ -220,7 +220,8 @@ element, not an arc.)
 ## Development
 
 ```bash
-python -m pip install -e '.[dev]'
+python -m pip install --upgrade pip  # --group needs pip 25.1
+python -m pip install -e . --group dev
 ruff format --check .
 ruff check .
 ty check
