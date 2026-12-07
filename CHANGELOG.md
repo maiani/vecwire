@@ -2,8 +2,9 @@
 
 All notable changes to this project are documented in this file.
 
-The format is based on [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+The format is based on
+[Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/), and this project
+adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
@@ -29,7 +30,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optional `font_family` on plain-text `Circuit.label` calls, so labels can
   use the same typeface as other figure sources.
 - `Circuit.to_svg_document()` credits VecWire: the document opens with Dublin
-  Core metadata naming "VecWire vX, https://github.com/maiani/vecwire" as its
+  Core metadata naming `VecWire vX, https://github.com/maiani/vecwire` as its
   creator, as Matplotlib and Inkscape do. The circuit's own tree is unchanged.
 
 ### Changed

@@ -69,12 +69,13 @@ python examples/harmonic_junctions.py      # the junction symbol legend
 
 `fig1a_cqed.py` draws a shunt capacitance `C` across an inductor `L` in series
 with a parallel junction branch of `V_J` and `C_J`, marking the node phases `φ`
-and `δ`. `harmonic_junctions.py` draws the bare X beside the boxed
-`m = 1, 2, 3` and `sin` symbols, and an inductor in series with a sinusoidal
-junction next to the multiharmonic junction it acts like. Both previews are
-checked in: [fig1a.svg](https://github.com/maiani/vecwire/blob/v0.3.0/examples/fig1a.svg) and
-[harmonic_junctions.svg](https://github.com/maiani/vecwire/blob/v0.3.0/examples/harmonic_junctions.svg). Without `--tex`
-the examples use plain SVG text and need no TeX installation.
+and `δ`. `harmonic_junctions.py` draws the bare X beside the boxed `m = 1, 2, 3`
+and `sin` symbols, and an inductor in series with a sinusoidal junction next to
+the multiharmonic junction it acts like. Both previews are checked in:
+[fig1a.svg](https://github.com/maiani/vecwire/blob/v0.3.0/examples/fig1a.svg)
+and
+[harmonic_junctions.svg](https://github.com/maiani/vecwire/blob/v0.3.0/examples/harmonic_junctions.svg).
+Without `--tex` the examples use plain SVG text and need no TeX installation.
 
 ## Nodes and wires
 
@@ -224,9 +225,12 @@ python -m pip install --upgrade pip  # --group needs pip 25.1
 python -m pip install -e . --group dev
 ruff format --check .
 ruff check .
+rumdl check .
 ty check
 pytest
 ```
+
+Use `rumdl fmt .` to format Markdown and wrap prose at 80 columns.
 
 After touching drawing code, rerun both examples and diff their output against
 `examples/fig1a.svg` and `examples/harmonic_junctions.svg`; every changed byte

@@ -35,7 +35,7 @@ Issues = "https://github.com/maiani/vecwire/issues"
 tex = ["vectex>=0.5"]
 
 [dependency-groups]
-dev = ["types-lxml>=2025.3.30", "ty>=0.0.84", "pytest>=8", "ruff>=0.13"]
+dev = ["types-lxml>=2025.3.30", "ty>=0.0.84", "pytest>=8", "ruff>=0.13", "rumdl>=0.3"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/vecwire"]
@@ -71,6 +71,21 @@ select = ["B", "E", "F", "I", "N", "RUF", "S", "UP"]
 # S314: tests parse SVG this package just generated, not untrusted input.
 "tests/**" = ["ANN", "S101", "S314"]
 "examples/**" = ["ANN", "S101"]
+
+[tool.rumdl]
+line-length = 80
+
+[tool.rumdl.MD013]
+code-blocks = false
+reflow = true
+
+[tool.rumdl.MD033]
+# Centered README images and captions.
+allowed-elements = ["a", "code", "img", "p", "sub"]
+
+[tool.rumdl.MD060]
+enabled = true
+style = "compact"
 
 [tool.ty.src]
 include = ["src"]

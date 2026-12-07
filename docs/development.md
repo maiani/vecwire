@@ -13,8 +13,8 @@ builds both distributions (the wheel from the sdist), and runs
 3.12 to 3.15, must pass.
 
 Publishing goes through a
-[Trusted Publisher on PyPI](https://docs.pypi.org/trusted-publishers/), configured
-with these exact values:
+[Trusted Publisher on PyPI](https://docs.pypi.org/trusted-publishers/),
+configured with these exact values:
 
 | Field | Value |
 | --- | --- |
@@ -33,10 +33,11 @@ which creates the project on the first upload.
 
 For a release:
 
-1. Update the version in `pyproject.toml` and `src/vecwire/__init__.py` together.
-2. Move the relevant `Unreleased` changelog entries into a dated release section.
-   The README is the PyPI page, so its image and links are absolute: point them
-   at the new tag.
+1. Update the version in `pyproject.toml` and `src/vecwire/__init__.py`
+   together.
+2. Move the relevant `Unreleased` changelog entries into a dated release
+   section. The README is the PyPI page, so its image and links are absolute:
+   point them at the new tag.
 3. Run validation and build the wheel and sdist. Commit the release changes.
 4. Push `main`, wait for CI to pass, then push only the new tag, such as
    `v0.3.0`. Its push triggers publishing. Never push all tags at once: any
