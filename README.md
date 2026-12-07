@@ -237,17 +237,10 @@ After touching drawing code, rerun both examples and diff their output against
 should be one the change intended. Releases are described in
 [docs/development.md](https://github.com/maiani/vecwire/blob/main/docs/development.md).
 
-## Related projects
+## Figure composition
 
-VecWire is developed alongside [FigWorks](https://github.com/maiani/figworks),
-which composes multi-panel figures, and two other producers of editable SVG:
-[VecTeX](https://github.com/maiani/vectex) (TeX equations) and
-[VecView](https://github.com/maiani/vecview) (layered 3D schematics). All four
-share one premise: figures generated from code, with stable ids and
-byte-identical output, that stay editable in Inkscape.
-
-VecWire does not depend on FigWorks. FigWorks places a `Circuit` in a panel
-through `to_svg_document()` alone; see its README.
+[FigWorks](https://github.com/maiani/figworks) accepts a `Circuit` directly
+through `to_svg_document()`. Component IDs survive placement in a panel.
 
 ## License
 
